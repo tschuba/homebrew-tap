@@ -1,26 +1,26 @@
 class Stackrig < Formula
   desc "Runs Coolify-generated compose stacks without Coolify"
   homepage "https://github.com/tschuba/stackrig"
-  version "2.0.0"
+  version "2.1.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/tschuba/stackrig/releases/download/v2.0.0/strig-2.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "9dab0c456d1f2f020d0dd6c16eb5f331893b0449f47505785a3aa7c919eb3be5"
+      url "https://github.com/tschuba/stackrig/releases/download/v2.1.0/strig-2.1.0-aarch64-apple-darwin.tar.gz"
+      sha256 "fbdedd63c5cec21c37f175d2e84c1803ac9c1c75b163dbd0e1a5f9be7f306866"
     end
     on_intel do
-      url "https://github.com/tschuba/stackrig/releases/download/v2.0.0/strig-2.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "56be62f42fc7edbef42421f665cbae5c398494cf7184f90c1af8338cad77ee84"
+      url "https://github.com/tschuba/stackrig/releases/download/v2.1.0/strig-2.1.0-x86_64-apple-darwin.tar.gz"
+      sha256 "004e41310fe9430b1c6a0b603cdb53f6d4a93dd6083f965674ece5a71a87ade3"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/tschuba/stackrig/releases/download/v2.0.0/strig-2.0.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "8255deff4338c77993fdad6b38ed711b9c20b0965792bde4549e492ff7e3a26b"
+      url "https://github.com/tschuba/stackrig/releases/download/v2.1.0/strig-2.1.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "a87156ed9e072c8564bba8087dfd05ce241a6460a3dd31436335f692c36c38aa"
     end
     on_intel do
-      url "https://github.com/tschuba/stackrig/releases/download/v2.0.0/strig-2.0.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "84802e53c141ab8b9b866f995ca1f3c7c1c07be561a0c2f905fcd6fef2dfce66"
+      url "https://github.com/tschuba/stackrig/releases/download/v2.1.0/strig-2.1.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "5c4973bb1f939d91d504644c1d301686ada085fe96f8098ab690a0fc2f520ff7"
     end
   end
 
